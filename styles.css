@@ -37,9 +37,9 @@ img, svg { max-width: 100%; }
 .site-header.scrolled { background: rgba(0,0,0,.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 76px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.brand svg, .brand img { display: block; width: auto; height: 68px; flex: none; }
-.brand-name { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; letter-spacing: -.02em; }
-.brand-name span { color: var(--muted); font-family: var(--sans); font-size: .8rem; margin-left: 6px; letter-spacing: .04em; }
+.brand svg, .brand img { display: block; width: auto; height: 60px; flex: none; }
+.brand-name { font-family: var(--serif); font-weight: 600; font-size: 1.55rem; letter-spacing: -.02em; }
+.brand-name span { color: var(--muted); font-family: var(--sans); font-size: .95rem; margin-left: 6px; letter-spacing: .04em; }
 .nav-links { display: flex; align-items: center; gap: 34px; }
 .nav-links a { text-decoration: none; font-size: .94rem; color: var(--muted); transition: color .2s; }
 .nav-links a:hover { color: var(--text); }
@@ -157,8 +157,8 @@ footer a:hover { color: var(--text); }
 }
 @media (max-width: 430px) {
   .brand { gap: 8px; }
-  .brand svg, .brand img { height: 60px; }
-  .brand-name { font-size: 1.1rem; }
+  .brand svg, .brand img { height: 54px; }
+  .brand-name { font-size: 1.2rem; }
   .nav-links .btn-gold { padding: 9px 13px; font-size: .82rem; white-space: nowrap; }
 }
 @media (max-width: 350px) {
